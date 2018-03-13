@@ -1,0 +1,22 @@
+
+This is the m.swim.\* documentation
+
+### 1. [Download and installation](#download-and-installation)
+### 2. [Contributing, developing and debugging](developing_debugging)
+### 3. [Using the GUI](#using-the-gui)
+### 4. [Help pages](#help-pages)
+#### 4.1 [m.swim.subbasins](m.swim.subbasins)
+#### 4.2 [m.swim.routing](m.swim.routing)
+#### 4.3 [m.swim.substats](m.swim.substats)
+#### 4.4 [m.swim.hydrotopes](m.swim.hydrotopes)
+#### 4.5 [m.swim.climate](m.swim.climate)
+### 5. [Prerequisits](#prerequisits)
+### 6. [Workflow and map dependencies](#workflow-and-map-dependencies)
+### 7. [Setting up a SWIM project](#setting-up-a-swim-project)
+#### 7.1 [Stations](#stations)
+#### 7.2 [Subbasins](#subbasins)
+#### 7.3 [Hydrotopes](#hydrotopes)
+#### 7.4 [Routing](#routing)
+#### 7.5 [Subbasin statistics](#subbasin-statistics)
+#### 7.6 [Additional files](#additional-files)
+### 8. [GRASS best practice](#grass-best-practices)
